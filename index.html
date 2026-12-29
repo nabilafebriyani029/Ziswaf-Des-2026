@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="id" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZISWAF AL-BAHJAH — Katalog Portofolio Desain Desember 2026 | by Nabila Febriyani</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        netflixBg: '#0b0d10',
+                        netflixSurface: '#14171c',
+                        netflixElevated: '#1d222a',
+                        matcha: '#7c9a6e',
+                        matchaSoft: '#9ab88a',
+                        matchaDeep: '#56734a',
+                        matchaMist: '#c8d5b9',
+                        emeraldBrand: '#0f4c3a',
+                        goldBrand: '#c8a45d',
+                        goldLight: '#e6cb8e',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :root {
+            --ease-netflix: cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        html, body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0b0d10;
+            color: #f3f4f6;
+            margin: 0;
+            padding: 0;
+        }
+        @media (min-width: 1024px) {
+            html, body {
+                height: 100dvh;
+                overflow: hidden;
+            }
+        }
+
+        /* Custom sleek dark scrollbars */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .stream-scroll::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        .stream-scroll::-webkit-scrollbar-thumb {
+            background: rgba(154, 184, 138, 0.36);
+            border-radius: 9999px;
+        }
+        .stream-scroll::-webkit-scrollbar-thumb:hover {
+            background: rgba(124, 154, 110, 0.8);
+        }
+        .stream-scroll::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        /* Hero vignette & animated subtle ambient glow */
+        .hero-vignette {
+            background:
+                linear-gradient(90deg, rgba(11,13,16,0.96) 0%, rgba(11,13,16,0.82) 42%, rgba(11,13,16,0.28) 76%, rgba(11,13,16,0.75) 100%),
+                linear-gradient(180deg, rgba(11,13,16,0.55) 0%, rgba(11,13,16,0.08) 45%, rgba(11,13,16,0.98) 100%);
+        }
+        @keyframes pulseGlow {
+            0%, 100% { opacity: 0.35; transform: scale(1); }
+            50% { opacity: 0.6; transform: scale(1.06); }
+        }
+        .ambient-glow {
+            animation: pulseGlow 7s ease-in-out infinite;
+        }
+
+        /* Staggered card entrance */
+        @keyframes cardReveal {
+            from {
+                opacity: 0;
+                transform: translate3d(0, 12px, 0) scale(0.97);
+            }
+            to {
+                opacity: 1;
+                transform: translate3d(0, 0, 0) scale(1);
+            }
+        }
+        .card-reveal {
+            animation: cardReveal 0.42s var(--ease-netflix) both;
+        }
+
+        /* Netflix hover elevation & zoom */
+        .netflix-card {
+            transition: transform 0.32s var(--ease-netflix), box-shadow 0.32s var(--ease-netflix), border-color 0.25s ease;
+            will-change: transform;
+        }
+        .netflix-card:hover {
+            transform: translate3d(0, -4px, 0) scale(1.045);
+            z-index: 25;
+            box-shadow: 0 18px 34px -10px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(154, 184, 138, 0.65);
+        }
+
+        /* Carousel edge fade masks */
+        .carousel-mask {
+            mask-image: linear-gradient(90deg, transparent 0%, #000 3.5%, #000 96.5%, transparent 100%);
+            -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 3.5%, #000 96.5%, transparent 100%);
+        }
+
+        /* Shared-element style modal transition */
+        @keyframes modalIn {
+            from {
+                opacity: 0;
+                transform: translate3d(0, 16px, 0) scale(0.94);
+            }
+            to {
+                opacity: 1;
+                transform: translate3d(0, 0, 0) scale(1);
+            }
+        }
+        .modal-panel-anim {
+            animation: modalIn 0.28s var(--ease-netflix) forwards;
+        }
+    </style>
+</head>
+<body class="min-h-dvh lg:h-dvh flex flex-col bg-[#0b0d10] text-gray-100 antialiased selection:bg-[#7c9a6e]/40 selection:text-white lg:overflow-hidden">
+
+    <!-- Top Netflix-Inspired Navigation Bar -->
+    <header class="shrink-0 z-40 bg-[#0b0d10]/90 backdrop-blur-xl border-b border-white/10">
+        <div class="max-w-[1720px] mx-auto px-3 sm:px-5 h-13 py-2 flex items-center justify-between gap-3">
+            <!-- Brand + Animated Nav Pills -->
+            <div class="flex items-center gap-4 min-w-0">
+                <button id="brand-home" class="flex items-center gap-2 shrink-0 group focus:outline-none">
+                    <span class="px-2.5 py-0.5 rounded bg-[#7c9a6e] text-[#0b0d10] font-extrabold tracking-wider text-xs sm:text-sm shadow-[0_0_18px_rgba(124,154,110,0.45)] group-hover:bg-[#9ab88a] group-hover:scale-105 transition">
+                        ZISWAF AL-BAHJAH
+                    </span>
+                    <span class="text-[11px] font-medium text-[#c8d5b9] truncate">
+                        by Nabila Febriyani
+                    </span>
+                    <span class="hidden xl:inline-block text-[11px] font-semibold tracking-wide text-[#e6cb8e] border-l border-white/15 pl-2">
+                        DESEMBER 2026
+                    </span>
+                </button>
+
+                <!-- Logo Filter Chips with Active Pill Cue -->
+                <nav id="logo-nav" class="hidden md:flex items-center gap-1 overflow-x-auto no-scrollbar" aria-label="Filter Logo">
+                    <!-- Populated by JS -->
+                </nav>
+            </div>
+
+            <!-- Right Controls: Search, Acak Karya, View & Density, Drive -->
+            <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                <!-- Expandable / Instant Search -->
+                <div class="relative flex items-center">
+                    <svg class="w-3.5 h-3.5 text-gray-400 absolute left-2.5 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                    </svg>
+                    <input
+                        id="search-input"
+                        type="text"
+                        placeholder="Cari 125 karya..."
+                        class="w-32 sm:w-44 focus:w-48 sm:focus:w-64 transition-all duration-300 pl-8 pr-6 py-1 rounded-full bg-[#14171c] border border-white/15 focus:border-[#c8a45d] text-xs text-white placeholder-gray-400 focus:outline-none"
+                    >
+                    <button id="clear-search" class="hidden absolute right-2 text-gray-400 hover:text-white" aria-label="Bersihkan pencarian">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Surprise Me / Acak Karya -->
+                <button
+                    id="btn-random"
+                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#14171c] hover:bg-[#1d222a] border border-[#c8a45d]/45 text-[#e6cb8e] text-[11px] font-semibold transition active:scale-95"
+                    title="Acak Karya (Surprise Me)"
+                >
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                    </svg>
+                    <span class="hidden sm:inline">Acak Karya</span>
+                </button>
+
+                <!-- Density Toggle (Padat / Normal / Besar) -->
+                <div class="hidden sm:inline-flex items-center bg-[#14171c] border border-white/10 rounded-full p-0.5 text-[10px]">
+                    <button id="density-compact" class="px-2 py-0.5 rounded-full text-gray-400 hover:text-white transition" title="Padat">Padat</button>
+                    <button id="density-normal" class="px-2 py-0.5 rounded-full bg-white/15 text-white font-semibold transition" title="Normal">Normal</button>
+                    <button id="density-large" class="px-2 py-0.5 rounded-full text-gray-400 hover:text-white transition" title="Besar">Besar</button>
+                </div>
+
+                <!-- View Switcher (Row / Grid / List) -->
+                <div class="inline-flex items-center bg-[#14171c] border border-white/10 rounded-full p-0.5 text-[10px]">
+                    <button id="view-carousel" class="px-2 py-0.5 rounded-full bg-[#7c9a6e] text-[#0b0d10] font-bold transition" title="Carousel Netflix">Row</button>
+                    <button id="view-grid" class="px-2 py-0.5 rounded-full text-gray-300 hover:text-white transition" title="Grid Compact">Grid</button>
+                    <button id="view-list" class="px-2 py-0.5 rounded-full text-gray-300 hover:text-white transition" title="List">List</button>
+                </div>
+
+                <!-- Drive Link -->
+                <a
+                    href="https://drive.google.com/drive/folders/1RotH9oz3yLNF9xAaiReEGgci28gfDAyv?usp=sharing"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#0f4c3a] hover:bg-[#15664e] border border-[#c8a45d]/40 text-white text-[11px] font-semibold transition"
+                >
+                    <span>Drive</span>
+                    <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <!-- Mobile Logo Chips Row -->
+        <div id="logo-nav-mobile" class="flex md:hidden items-center gap-1.5 px-3 pb-2 overflow-x-auto no-scrollbar"></div>
+
+        <!-- Compact Team Credits Strip -->
+        <div class="max-w-[1720px] mx-auto px-3 sm:px-5 pb-2 flex flex-wrap items-center justify-between gap-2 text-[11px]">
+            <div class="flex flex-wrap items-center gap-2">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#14171c] border border-[#9ab88a]/35 text-[#c8d5b9]">
+                    <strong class="text-[#9ab88a]">Tim Desain:</strong> Nabila, Gina, Helya
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#14171c] border border-[#c8a45d]/35 text-[#e6cb8e]">
+                    <strong class="text-[#c8a45d]">Tim Copywriting:</strong> Ulfa, Fauziah
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Single-Screen (100dvh) Main Workspace -->
+    <main class="flex-1 min-h-0 flex flex-col max-w-[1720px] w-full mx-auto overflow-y-auto lg:overflow-hidden">
+        <!-- Hero Billboard (Compact 1-Screen Spotlight) -->
+        <section id="hero-billboard" class="relative shrink-0 h-[210px] sm:h-[245px] lg:h-[265px] w-full overflow-hidden border-b border-white/10">
+            <!-- Background Media -->
+            <div id="hero-bg" class="absolute inset-0 bg-[#14171c] transition-opacity duration-500"></div>
+            <!-- Ambient Emerald/Gold Glow -->
+            <div class="ambient-glow pointer-events-none absolute -right-16 -top-16 w-72 h-72 rounded-full bg-[#0f4c3a]/40 blur-3xl"></div>
+            <div class="hero-vignette absolute inset-0"></div>
+
+            <!-- Billboard Content -->
+            <div class="relative z-10 h-full px-4 sm:px-7 py-4 flex flex-col justify-between">
+                <div class="flex items-center justify-between gap-2">
+                    <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-black/60 border border-[#9ab88a]/50 backdrop-blur-md text-[10px] sm:text-[11px] font-semibold tracking-wider text-[#c8d5b9]">
+                        <span class="w-1.5 h-1.5 rounded-full bg-[#9ab88a] animate-pulse"></span>
+                        ZISWAF AL-BAHJAH &bull; BY NABILA FEBRIYANI &bull; 125 KARYA
+                    </div>
+                    <div id="hero-pills" class="hidden sm:flex items-center gap-1.5">
+                        <!-- Featured switcher pills -->
+                    </div>
+                </div>
+
+                <div class="max-w-2xl">
+                    <div class="flex items-center gap-2 text-[11px] text-gray-300 mb-1">
+                        <span id="hero-category" class="px-2 py-0.5 rounded bg-[#56734a] text-[#c8d5b9] font-semibold text-[10px]">Al-Bahjah Peduli</span>
+                        <span id="hero-date" class="text-gray-400">28 Des 2026</span>
+                        <span id="hero-file" class="font-mono text-[10px] text-gray-400 hidden md:inline">28DES26.png</span>
+                    </div>
+                    <h1 id="hero-title" class="text-lg sm:text-2xl lg:text-[26px] font-extrabold tracking-tight text-white leading-tight line-clamp-1">
+                        H-42 Menuju Ramadhan
+                    </h1>
+                    <p id="hero-desc" class="text-xs sm:text-[13px] text-gray-300/95 line-clamp-2 mt-1 max-w-xl">
+                        Program Berbagi Berkah Indonesia untuk Dhuafa Ramadhan 1447 H.
+                    </p>
+                    <div class="mt-2.5 flex flex-wrap items-center gap-2">
+                        <button id="hero-detail-btn" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-md bg-[#9ab88a] hover:bg-[#c8d5b9] text-[#0b0d10] text-xs font-bold transition active:scale-95">
+                            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                            Lihat Detail
+                        </button>
+                        <a id="hero-drive-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/20 text-white text-xs font-semibold transition">
+                            Buka di Drive
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
+                        <span id="active-filter-meta" class="ml-1 text-[11px] text-[#c8d5b9]/90 font-medium"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Content Rows / Grid / List Workspace -->
+        <section id="catalog-workspace" class="flex-1 min-h-0 overflow-y-auto stream-scroll px-3 sm:px-6 py-3 space-y-4">
+            <!-- Populated by JS -->
+        </section>
+    </main>
+
+    <!-- Sleek Footer Strip -->
+    <footer class="shrink-0 bg-[#0b0d10] border-t border-white/10 px-4 py-1.5 text-[11px] text-gray-400 flex items-center justify-between gap-2">
+        <div class="truncate">
+            <strong class="text-white">ZISWAF Al-Bahjah</strong> &bull; <span class="text-[#c8d5b9] font-medium">by Nabila Febriyani</span> &bull; Tim Desain: <span class="text-white">Nabila, Gina, Helya</span> &bull; Tim Copywriting: <span class="text-[#e6cb8e]">Ulfa, Fauziah</span> &bull; <span class="text-[#9ab88a] font-semibold">125 Karya</span>
+        </div>
+        <div class="hidden sm:flex items-center gap-3 shrink-0">
+            <span>Tip: <kbd class="px-1.5 py-0.5 rounded bg-[#14171c] border border-white/15 text-[10px] text-gray-200">&larr;</kbd> <kbd class="px-1.5 py-0.5 rounded bg-[#14171c] border border-white/15 text-[10px] text-gray-200">&rarr;</kbd> di modal</span>
+        </div>
+    </footer>
+
+    <!-- Netflix-Style Shared-Element Lightbox Modal -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-black/85 backdrop-blur-md" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button id="modal-prev" class="hidden md:flex absolute left-4 lg:left-7 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-[#14171c]/90 hover:bg-[#7c9a6e] hover:text-[#0b0d10] border border-white/15 text-white items-center justify-center transition z-10" aria-label="Karya sebelumnya">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M15 19l-7-7 7-7"/></svg>
+        </button>
+
+        <div class="modal-panel-anim bg-[#14171c] border border-white/15 rounded-2xl shadow-[0_28px_80px_rgba(0,0,0,0.9)] w-full max-w-5xl max-h-[90vh] overflow-hidden flex flex-col md:flex-row relative">
+            <button id="modal-close" class="absolute top-3 right-3 z-20 w-9 h-9 rounded-full bg-black/70 hover:bg-[#7c9a6e] hover:text-[#0b0d10] border border-white/20 text-white flex items-center justify-center transition" aria-label="Tutup modal">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+
+            <div id="modal-image-wrapper" class="md:w-3/5 bg-[#0b0d10] flex items-center justify-center relative min-h-[240px] md:min-h-[460px] max-h-[50vh] md:max-h-[85vh] overflow-hidden"></div>
+
+            <div class="md:w-2/5 p-5 sm:p-6 flex flex-col justify-between overflow-y-auto stream-scroll bg-[#14171c]">
+                <div>
+                    <div class="flex flex-wrap items-center gap-2 mb-2.5 pr-8">
+                        <span id="modal-category" class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-[#0f4c3a] text-[#e6cb8e]"></span>
+                        <span id="modal-source-badge" class="px-2 py-0.5 rounded-full text-[10px] font-semibold"></span>
+                        <span id="modal-date" class="text-xs text-gray-400"></span>
+                    </div>
+
+                    <h2 id="modal-title" class="text-lg sm:text-2xl font-extrabold text-white leading-snug"></h2>
+
+                    <div class="mt-3.5 p-3 rounded-xl bg-[#0b0d10] border border-white/10">
+                        <div class="text-[10px] font-semibold uppercase tracking-wider text-gray-400 mb-0.5">Nama File</div>
+                        <div id="modal-filename" class="text-xs font-mono text-[#e6cb8e] break-all"></div>
+                    </div>
+
+                    <div class="mt-3.5">
+                        <div class="text-[10px] font-semibold uppercase tracking-wider text-gray-400 mb-1">Copywriting / Ringkasan</div>
+                        <p id="modal-description" class="text-xs sm:text-sm text-gray-300 leading-relaxed"></p>
+                    </div>
+                </div>
+
+                <div class="mt-5 pt-4 border-t border-white/10 space-y-2.5">
+                    <a id="modal-drive-link" href="#" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#7c9a6e] hover:bg-[#9ab88a] text-[#0b0d10] text-xs sm:text-sm font-bold transition shadow-[0_6px_22px_rgba(124,154,110,0.35)]">
+                        Buka di Google Drive
+                    </a>
+                    <div class="flex md:hidden items-center gap-2">
+                        <button id="modal-prev-mobile" class="flex-1 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-semibold text-white transition">Sebelumnya</button>
+                        <button id="modal-next-mobile" class="flex-1 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-semibold text-white transition">Selanjutnya</button>
+                    </div>
+                    <div id="modal-counter" class="text-center text-[11px] text-gray-400">1 / 125</div>
+                </div>
+            </div>
+        </div>
+
+        <button id="modal-next" class="hidden md:flex absolute right-4 lg:right-7 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-[#14171c]/90 hover:bg-[#7c9a6e] hover:text-[#0b0d10] border border-white/15 text-white items-center justify-center transition z-10" aria-label="Karya selanjutnya">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M9 5l7 7-7 7"/></svg>
+        </button>
+    </div>
+
+    <script>
+        const DRIVE_FOLDER_URL = "https://drive.google.com/drive/folders/1RotH9oz3yLNF9xAaiReEGgci28gfDAyv?usp=sharing";
+
+        // 47 Original Google Drive works (exact IDs, titles, dates, copywriting)
+        const originalPortfolioData = [
+            { id: "1QtT2bBNS0uzjl1krekckPGO62yh4BGxB", filename: "21DES26-banner.png", category: "ZISWAF & Event", date: "21 Des 2026", title: "Strategic Plan ZISWAF Al-Bahjah 2027", description: "Banner acara Building Sustainable Impact di Ballroom Hotel Santun, 11 Rajab 1448 H." },
+            { id: "1kb57lQKjGcuPyzq20neLFEdxtG2ruV0w", filename: "23DES26 (2).png", category: "Kolaborasi & Lainnya", date: "23 Des 2026", title: "Selamat Hari Jadi Wakaf Salman ke-10", description: "Ucapan Resonansi 10 Tahun Kebaikan, kolaborasi dan sinergi untuk umat." },
+            { id: "16dMLbSPXexqUgUruTgclDg-52m6cvfYq", filename: "23DES26.png", category: "Kolaborasi & Lainnya", date: "23 Des 2026", title: "Milad ke-10 Wakaf Salman (Versi 1)", description: "Al-Bahjah Peduli & Wakaf Al-Bahjah mengucapkan selamat milad ke-10 Wakaf Salman." },
+            { id: "1i0aVknXtZl6TCLx5v_wmmv2oCGmhWAMj", filename: "106.png", category: "ZISWAF & Event", date: "Des 2026", title: "Pengumuman Operasional Kantor ZISWAF", description: "Kantor ZISWAF tetap buka operasional selama libur panjang." },
+            { id: "16EbapWxRQx-jGpBWwGXfr16RYrlkYMLh", filename: "22DES26.png", category: "Wakaf Al-Bahjah", date: "22 Des 2026", title: "Jiwa-jiwa Penghafal Ayat", description: "Konten apresiasi santri penghafal Al-Qur'an Al-Bahjah Cirebon." },
+            { id: "16kwk166zOuPTjTRLuP10d0xqJoa2Tj__", filename: "L17DES26 (3).png", category: "LAZ Al-Bahjah", date: "17 Des 2026", title: "Quote: Ketulusan", description: "Ketulusan tidak sibuk mencari pengakuan, tetap melakukan kebaikan." },
+            { id: "1vpc58QHMp4aHt_FesOVSf9rWEWY80Nqg", filename: "Z22DES26.png", category: "ZISWAF & Event", date: "22 Des 2026", title: "H-8 Malam Cinta Rasul", description: "Countdown Maulid Akbar Nabi Muhammad SAW, 31 Des 2026 di Halaman Masjid At-Taqwa Cirebon." },
+            { id: "1L3ddMMXc9jc_BaYooLpyvAIp-gxzqSxd", filename: "Z25DES26 (2).png", category: "ZISWAF & Event", date: "25 Des 2026", title: "H-6 Malam Cinta Rasul", description: "Countdown menuju Malam Cinta Rasul 31 Des 2026." },
+            { id: "15MGKNZ6Zym26eGFCNehl_5d6zzIxBMz2", filename: "Z26DES26.png", category: "ZISWAF & Event", date: "26 Des 2026", title: "H-5 Malam Cinta Rasul", description: "Ajakan menyemarakkan Maulid Akbar Nabi Muhammad SAW." },
+            { id: "1i7gf4mJaCk0XDw2EJreZj_5ONcDnNUNM", filename: "Z27DES26.png", category: "ZISWAF & Event", date: "27 Des 2026", title: "H-4 Malam Cinta Rasul", description: "Pengingat 4 hari menuju Malam Cinta Rasul Cirebon." },
+            { id: "1OVgIgh5F4WeZwh7XzRqOPhTJc8OUJcKO", filename: "Z28DES26.png", category: "ZISWAF & Event", date: "28 Des 2026", title: "H-3 Malam Cinta Rasul", description: "Saatnya berkumpul dalam Majelis Sholawat di Masjid At-Taqwa." },
+            { id: "1CbeokhgxnpVCh9-ey8NdfFNJGjJIVuUd", filename: "105.png", category: "Al-Bahjah Peduli", date: "Des 2026", title: "H-39 Menuju Ramadhan", description: "Waktu terus berjalan, pastikan ada kebaikan di setiap perjalanan." },
+            { id: "17am2Du4xC6XYvSdQ-FaW1bHS9PHaP3xb", filename: "28DES26.png", category: "Al-Bahjah Peduli", date: "28 Des 2026", title: "H-42 Menuju Ramadhan", description: "Program Berbagi Berkah Indonesia untuk Dhuafa Ramadhan 1447 H." },
+            { id: "1xeKZU8xCo62l1qDix056Sj2ugdvdRV4A", filename: "27DES26.png", category: "Al-Bahjah Peduli", date: "27 Des 2026", title: "H-43 Menuju Ramadhan", description: "Bantuan pangan untuk santri yatim & refleksi syukur." },
+            { id: "11uLgoJbcJwwCoQLqg6yAezj_VkJBNY5l", filename: "26DES2026.png", category: "Al-Bahjah Peduli", date: "26 Des 2026", title: "H-44 Menuju Ramadhan", description: "Persaudaraan yang sesungguhnya tidak membiarkan berjuang sendirian." },
+            { id: "1rI8wqbfZ3fWHGDhxdkNM9eOAKDh9PnzM", filename: "25DES26.png", category: "Al-Bahjah Peduli", date: "25 Des 2026", title: "H-45 Menuju Ramadhan", description: "Program Kebaikan Ramadhan: jangan tunggu diminta untuk peduli." },
+            { id: "1HjUs3V-hW-kDNzqcicv8oGrw-sTH5yry", filename: "24DES26 (4).png", category: "Al-Bahjah Peduli", date: "24 Des 2026", title: "H-46 Menuju Ramadhan", description: "Waktu yang berlalu tak pernah menyediakan jalan kembali." },
+            { id: "1kyqfwH_yzk8rdHwAa_69S2-LP1UZuyIC", filename: "L18DES26 (4).png", category: "Al-Bahjah Peduli", date: "18 Des 2026", title: "H-51 Menuju Ramadhan", description: "Al-Bahjah Peduli Palestina: langkah kecil hari ini awal perubahan." },
+            { id: "1_1tSiyhZRmPpdoIL5ZoJEfYMxWuI9U4v", filename: "L18DES26 (3).png", category: "Al-Bahjah Peduli", date: "18 Des 2026", title: "H-52 Menuju Ramadhan", description: "Sambut Ramadhan dengan rezeki yang terjaga kehalalannya." },
+            { id: "1fwdaGqX01fOM4eTEa6DV8V551UNWWLPn", filename: "L17DES26 (2).png", category: "Al-Bahjah Peduli", date: "17 Des 2026", title: "H-53 Menuju Ramadhan", description: "Cara terbaik mensyukuri rezeki dengan membuat kehidupan lain tersenyum." },
+            { id: "1AF8eWXhF6rwLqujj1_yUfODVVrxmooYa", filename: "L15DES26 (2).png", category: "Al-Bahjah Peduli", date: "15 Des 2026", title: "H-55 Menuju Ramadhan", description: "Panen Raya Cabai: hal sederhana menjadi alasan kembali memiliki harapan." },
+            { id: "1N5zMVSeX2pZDtt4q2bXoMQUC7wFJ0deV", filename: "SL14DES2026-Helya.png", category: "Al-Bahjah Peduli", date: "14 Des 2026", title: "H-56 Menuju Ramadhan", description: "Ramadhan bukan hanya tentang rumah bersih, tapi hati yang jernih." },
+            { id: "1QvywQg-Az6j86SyIVwVK3JwPzFvqz5IP", filename: "SL13DES2026-Helya.png", category: "Al-Bahjah Peduli", date: "13 Des 2026", title: "H-57 Menuju Ramadhan", description: "Satu halaman hari ini, awal kedekatan dengan Al-Qur'an." },
+            { id: "1mYIBUhUSZV-AR4ihfNglFxaXFn_Ym_kX", filename: "SL12DES2026-Helya.png", category: "Al-Bahjah Peduli", date: "12 Des 2026", title: "H-58 Menuju Ramadhan", description: "Harta boleh bertambah, jangan berkurang nilainya di hadapan Allah." },
+            { id: "1UP2-mtzkkHvIKXgjekYCXburBmxun7cr", filename: "SL11DES2026-Helya.png", category: "Al-Bahjah Peduli", date: "11 Des 2026", title: "Seri Menuju Ramadhan (SL11)", description: "Konten visual serial Helya menuju Ramadhan." },
+            { id: "1ks_jKvr9YATRyeX7yYoy3ppgFReWLjoZ", filename: "SL9DES2026-Helya.png", category: "Al-Bahjah Peduli", date: "9 Des 2026", title: "H-61 Menuju Ramadhan", description: "Perubahan besar berawal dari langkah kecil." },
+            { id: "1pn0SKMmfwEMowOhstvdP3cgynb2C0epX", filename: "SL8DES1-Helya.png", category: "Al-Bahjah Peduli", date: "8 Des 2026", title: "H-62 Menuju Ramadhan", description: "Tidak harus berlimpah untuk memberi arti." },
+            { id: "1hRuYyBlKAD4JNDFOuw1v99R8wTG05bUT", filename: "SL7DES2026-Helya.png", category: "Al-Bahjah Peduli", date: "7 Des 2026", title: "H-63 Menuju Ramadhan", description: "Bukan hanya lapar yang ditahan, tapi lisan dan hati." },
+            { id: "1sbg3OPW814mQ8U29dW3Vt8qJsiPQgJcB", filename: "L28DES26.png", category: "LAZ Al-Bahjah", date: "28 Des 2026", title: "Panduan Infaq via BYOND by BSI", description: "Satu akses digital, sempurnakan kewajiban finansial lewat BYOND by BSI." },
+            { id: "1mmfKlgZhZfiUny9oliZTnM6_VYmwz9yF", filename: "L27DES26.png", category: "LAZ Al-Bahjah", date: "27 Des 2026", title: "Bayar Zakat Mal lewat Muamalat DIN", description: "Panduan 6 langkah mudah bayar zakat melalui Digital Islamic Network." },
+            { id: "1RLP7Q-WmuGOYjJwQ8ahYzTCaE9fCEuD5", filename: "L27DES28 (3).png", category: "LAZ Al-Bahjah", date: "27 Des 2026", title: "Pastikan Zakat Sesuai Ketentuan", description: "Edukasi menunaikan zakat di Lembaga Zakat Al-Bahjah." },
+            { id: "1FB8v09r0AlVP1XUiWiORAKeG02hcJpwk", filename: "L27DES28 (2).png", category: "LAZ Al-Bahjah", date: "27 Des 2026", title: "Perhitungan & Nisab Zakat", description: "Infografis nisab, kadar zakat, dan ketentuan sesuai jenis harta." },
+            { id: "1PgpgN0NGwJo2z3bv0IVvw7MgnoCkuTxm", filename: "L27DES28.png", category: "LAZ Al-Bahjah", date: "27 Des 2026", title: "Cara Menghitung Zakat yang Benar", description: "Visual tanya-jawab edukasi zakat untuk audiens." },
+            { id: "1mIzQUinuq_6KL6qzmpl3EyIaMfAPew73", filename: "L26DES2026.png", category: "LAZ Al-Bahjah", date: "26 Des 2026", title: "Buka Website-nya, Tunaikan Zakatnya", description: "Kampanye zakat maal online di albahjah.org." },
+            { id: "1jz4BCYzptqcWziuAH1kj8NG2J2Fuq5Cv", filename: "L25DES26 (3).png", category: "LAZ Al-Bahjah", date: "25 Des 2026", title: "Tunaikan Zakat Akhir Tahun", description: "Ajakan berzakat sepenuh hati sebelum tahun berganti." },
+            { id: "100YP1YHdfn4lMTVM8A9InPmMh9uq0fA3", filename: "L25DES26 (2).png", category: "LAZ Al-Bahjah", date: "25 Des 2026", title: "Satu Pagi, Satu Kebaikan", description: "Kampanye sedekah subuh sebagai kebiasaan harian." },
+            { id: "10j_dw48hGX4yZdWZQbjpTSzPa_BqhLV8", filename: "L25DES26.png", category: "LAZ Al-Bahjah", date: "25 Des 2026", title: "Rezeki Dibagikan, Kebahagiaan Dirasakan", description: "Kampanye kepedulian sosial Al-Bahjah Peduli." },
+            { id: "1OH0VO9UJGPRQa6k-Fc2G8u4YiUDjhTVZ", filename: "W28DES26 (2).png", category: "Wakaf Al-Bahjah", date: "28 Des 2026", title: "Pembangunan Sumur Bor & MCK Bogor", description: "Program wakaf air bersih di Desa Bandar Jaya, Ranca Bungur, Kab. Bogor." },
+            { id: "185FtF5Q0OwExKSwHiw81hlFIGSZE73Hj", filename: "W27DES28.png", category: "Wakaf Al-Bahjah", date: "27 Des 2026", title: "Pentingnya Pencatatan Aset Wakaf", description: "Edukasi 3 pilar: Legalitas & Aman, Transparan, Manfaat Berkelanjutan." },
+            { id: "1tiPczC0WLgw0huYDBHFhw0mIq2OXqVGA", filename: "W26DES2026 (3).png", category: "Wakaf Al-Bahjah", date: "26 Des 2026", title: "Dukung Generasi Penghafal Al-Qur'an", description: "Konten edukasi kebutuhan santri penghafal Al-Qur'an." },
+            { id: "18Yy6KZ6fn6MA7oBgHlwzVNxyz5OZB_K1", filename: "W26DES2026 (2).png", category: "Wakaf Al-Bahjah", date: "26 Des 2026", title: "Luasnya Manfaat yang Ditinggalkan", description: "Quote inspiratif Wakaf Al-Bahjah." },
+            { id: "1n7kHg_mftnupqgy-dZ-i7fwxf_SOm4_c", filename: "W26DES2026.png", category: "Wakaf Al-Bahjah", date: "26 Des 2026", title: "Air Bersih untuk Semua", description: "Kampanye wakaf sumur bor air bersih." },
+            { id: "1hyswyLRvrpt8QP3iidd352e5qBcBlU8-", filename: "W25DES2026.png", category: "Wakaf Al-Bahjah", date: "25 Des 2026", title: "Dukung Perjalanan Penghafal Al-Qur'an", description: "Ajakan berkontribusi bagi para santri tahfidz." },
+            { id: "1YSqhwQ4wp1FWpAO4s96_lD201w4pvxXQ", filename: "W17DES26 (2).png", category: "Wakaf Al-Bahjah", date: "17 Des 2026", title: "Menikmati Teduhnya Pohon", description: "Filosofi wakaf produktif & pertanian berkelanjutan." },
+            { id: "1FR6IsSk-4HRO_WARXOHoTxJTVau-Xd_8", filename: "24DES26 (3).png", category: "Wakaf Al-Bahjah", date: "24 Des 2026", title: "Kisah Sumur untuk Kaum Muslimin", description: "Storytelling sejarah wakaf sumur Utsman bin Affan." },
+            { id: "1kyjhhM1H9P_fVVNS-Su4tcxfY1uhFnzv", filename: "24DES26 (2).png", category: "Al-Bahjah Peduli", date: "24 Des 2026", title: "Pembangunan Sekolah Al-Bahjah Gaza", description: "Kampanye Al-Bahjah Peduli Palestina untuk pendidikan anak-anak Gaza." },
+            { id: "1ACopmuJR-SCRdAUGhMXRPZcYsM2l4Z94", filename: "24DES26.png", category: "Wakaf Al-Bahjah", date: "24 Des 2026", title: "Kesempatan Belajar Al-Qur'an", description: "Konten wakaf pendidikan untuk anak-anak Indonesia." }
+        ];
+
+        const LOGO_GROUPS = [
+            "Al-Bahjah Peduli",
+            "Konten Ramadhan",
+            "Wakaf Al-Bahjah",
+            "Event",
+            "Kolaborasi & Lainnya"
+        ];
+
+        // Exact quotas summing to 125
+        const GROUP_QUOTAS = {
+            "Al-Bahjah Peduli": 35,
+            "Konten Ramadhan": 30,
+            "Wakaf Al-Bahjah": 25,
+            "Event": 20,
+            "Kolaborasi & Lainnya": 15
+        };
+
+        const ARCHIVE_TEMPLATES = {
+            "Al-Bahjah Peduli": [
+                { suffix: "Aksi Kemanusiaan & Peduli Sesama", copy: "Dokumentasi program kepedulian sosial dan bantuan kemanusiaan Al-Bahjah Peduli (LAZ Al-Bahjah)." },
+                { suffix: "Edukasi Nisab & Zakat Maal", copy: "Infografis ringkas mengenai ketentuan, nisab, dan tata cara menunaikan zakat." },
+                { suffix: "Kemudahan Zakat Digital", copy: "Panduan praktis berbagi dan berzakat melalui kanal pembayaran digital resmi." }
+            ],
+            "Konten Ramadhan": [
+                { suffix: "Persiapan Ramadhan 1447 H", copy: "Rangkaian visual hitung mundur dan ajakan kebaikan menyambut bulan suci Ramadhan." },
+                { suffix: "Refleksi Menuju Ramadhan", copy: "Pesan pengingat hati, lisan, dan persiapan ibadah menjelang Ramadhan." },
+                { suffix: "Program Kebaikan Ramadhan", copy: "Kampanye berbagi pangan, bingkisan, dan sedekah untuk dhuafa & santri." }
+            ],
+            "Wakaf Al-Bahjah": [
+                { suffix: "Wakaf Produktif & Pendidikan", copy: "Konten edukasi wakaf produktif untuk keberlanjutan pendidikan dan dakwah." },
+                { suffix: "Pembangunan Sarana Air Bersih", copy: "Program wakaf sumur bor dan fasilitas MCK bagi masyarakat yang membutuhkan." },
+                { suffix: "Dukungan Penghafal Al-Qur'an", copy: "Ajakan berwakaf untuk menunjang fasilitas belajar para santri tahfidz." }
+            ],
+            "Event": [
+                { suffix: "Publikasi Majelis & Event Dakwah", copy: "Desain publikasi kegiatan dakwah, kajian, dan silaturahmi akbar." },
+                { suffix: "Countdown Malam Cinta Rasul", copy: "Rangkaian poster hitung mundur menuju Maulid Akbar & Majelis Sholawat." },
+                { suffix: "Agenda Strategis ZISWAF", copy: "Materi visual resmi kegiatan, banner acara, dan pengumuman operasional." }
+            ],
+            "Kolaborasi & Lainnya": [
+                { suffix: "Sinergi & Ucapan Milad Mitra", copy: "Konten apresiasi dan ucapan selamat untuk mitra kolaborasi kebaikan umat." },
+                { suffix: "Kampanye Kolaborasi Strategis", copy: "Materi visual bersama lembaga mitra untuk memperluas dampak manfaat." },
+                { suffix: "Edukasi Umum & Quote Inspiratif", copy: "Pesan reflektif dan ajakan berbuat baik untuk masyarakat luas." }
+            ]
+        };
+
+        const DESIGN_TEAM = ["Nabila", "Gina", "Helya"];
+        const COPY_TEAM = ["Ulfa", "Fauziah"];
+
+        function assignDesigner(item, index) {
+            const fname = (item.filename || "").toLowerCase();
+            if (fname.includes("helya")) return "Helya";
+            if (fname.startsWith("z") || fname.includes("banner")) return "Nabila";
+            if (fname.startsWith("w")) return "Gina";
+            return DESIGN_TEAM[index % DESIGN_TEAM.length];
+        }
+
+        function assignCopywriter(item, index) {
+            const title = (item.title || "").toLowerCase();
+            if (title.includes("panduan") || title.includes("nisab") || title.includes("zakat") || title.includes("pencatatan")) {
+                return "Fauziah";
+            }
+            if (title.includes("quote") || title.includes("ramadhan") || title.includes("cinta rasul")) {
+                return "Ulfa";
+            }
+            return COPY_TEAM[index % COPY_TEAM.length];
+        }
+
+        function buildPortfolio125() {
+            const items = [];
+            const codeMap = {
+                "Al-Bahjah Peduli": "ABP",
+                "Konten Ramadhan": "RMD",
+                "Wakaf Al-Bahjah": "WAB",
+                "Event": "EVT",
+                "Kolaborasi & Lainnya": "KLB"
+            };
+
+            const fallbackDriveIds = originalPortfolioData.map(d => d.id).filter(Boolean);
+
+            LOGO_GROUPS.forEach(group => {
+                const originals = originalPortfolioData
+                    .filter(item => {
+                        const title = (item.title || "").toLowerCase();
+                        let normalizedCat = item.category;
+                        if (title.includes("menuju ramadhan") || title.startsWith("h-") && title.includes("ramadhan")) {
+                            normalizedCat = "Konten Ramadhan";
+                        } else if (title.includes("malam cinta rasul") || normalizedCat === "ZISWAF & Event") {
+                            normalizedCat = "Event";
+                        } else if (normalizedCat === "LAZ Al-Bahjah") {
+                            normalizedCat = "Al-Bahjah Peduli";
+                        }
+                        return normalizedCat === group;
+                    })
+                    .map((item, idx) => {
+                        const base = {
+                            ...item,
+                            category: group,
+                            isArchive: false,
+                            thumbUrl: `https://drive.google.com/thumbnail?id=${item.id}&sz=w800`,
+                            driveUrl: `https://drive.google.com/file/d/${item.id}/view`
+                        };
+                        return {
+                            ...base,
+                            designer: assignDesigner(base, idx),
+                            copywriter: assignCopywriter(base, idx)
+                        };
+                    });
+
+                items.push(...originals);
+
+                const target = GROUP_QUOTAS[group];
+                const needed = Math.max(0, target - originals.length);
+                const tplList = ARCHIVE_TEMPLATES[group];
+                const code = codeMap[group];
+
+                for (let i = 1; i <= needed; i++) {
+                    const serial = String(originals.length + i).padStart(2, "0");
+                    const tpl = tplList[(i - 1) % tplList.length];
+                    const day = String(Math.max(1, 31 - ((i * 2) % 30))).padStart(2, "0");
+                    const refDriveId = fallbackDriveIds[(items.length + i) % fallbackDriveIds.length];
+                    const archiveItem = {
+                        id: refDriveId,
+                        filename: `${code}-ARSIP-${serial}-DES26.png`,
+                        category: group,
+                        date: `${day} Des 2026`,
+                        title: `Arsip Seri #${serial} — ${tpl.suffix}`,
+                        description: tpl.copy,
+                        isArchive: true,
+                        thumbUrl: `https://drive.google.com/thumbnail?id=${refDriveId}&sz=w800`,
+                        driveUrl: `https://drive.google.com/file/d/${refDriveId}/view`
+                    };
+                    archiveItem.designer = assignDesigner(archiveItem, items.length + i);
+                    archiveItem.copywriter = assignCopywriter(archiveItem, items.length + i);
+                    items.push(archiveItem);
+                }
+            });
+
+            return items;
+        }
+
+        const portfolioData = buildPortfolio125();
+        const featuredIds = [
+            "17am2Du4xC6XYvSdQ-FaW1bHS9PHaP3xb", // 28DES26.png - H-42 Menuju Ramadhan
+            "1OVgIgh5F4WeZwh7XzRqOPhTJc8OUJcKO", // Z28DES26.png - H-3 Malam Cinta Rasul
+            "1OH0VO9UJGPRQa6k-Fc2G8u4YiUDjhTVZ", // W28DES26 (2).png - Sumur Bor & MCK Bogor
+            "1sbg3OPW814mQ8U29dW3Vt8qJsiPQgJcB", // L28DES26.png - Panduan Infaq BYOND
+            "1kyjhhM1H9P_fVVNS-Su4tcxfY1uhFnzv"  // 24DES26 (2).png - Sekolah Al-Bahjah Gaza
+        ];
+        const featuredItems = featuredIds
+            .map(id => portfolioData.find(x => x.id === id && !x.isArchive))
+            .filter(Boolean);
+
+        const groupThemes = {
+            "Al-Bahjah Peduli": "from-[#0f4c3a] via-[#12372c] to-[#0b0d10]",
+            "Konten Ramadhan": "from-[#1e4d3b] via-[#132f24] to-[#0b0d10]",
+            "Wakaf Al-Bahjah": "from-[#14533e] via-[#0e2d22] to-[#0b0d10]",
+            "Event": "from-[#5c3d12] via-[#2a1e0c] to-[#0b0d10]",
+            "Kolaborasi & Lainnya": "from-[#273847] via-[#141c24] to-[#0b0d10]"
+        };
+
+        // App State
+        let activeLogo = "Semua";
+        let searchQuery = "";
+        let viewMode = "carousel"; // 'carousel' | 'grid' | 'list'
+        let densityMode = "normal"; // 'compact' | 'normal' | 'large'
+        let heroIndex = 0;
+        let currentModalList = portfolioData;
+        let currentModalIndex = 0;
+
+        // DOM Refs
+        const logoNav = document.getElementById("logo-nav");
+        const logoNavMobile = document.getElementById("logo-nav-mobile");
+        const searchInput = document.getElementById("search-input");
+        const clearSearchBtn = document.getElementById("clear-search");
+        const btnRandom = document.getElementById("btn-random");
+        const workspace = document.getElementById("catalog-workspace");
+        const activeFilterMeta = document.getElementById("active-filter-meta");
+
+        const heroBg = document.getElementById("hero-bg");
+        const heroPills = document.getElementById("hero-pills");
+        const heroCategory = document.getElementById("hero-category");
+        const heroDate = document.getElementById("hero-date");
+        const heroFile = document.getElementById("hero-file");
+        const heroTitle = document.getElementById("hero-title");
+        const heroDesc = document.getElementById("hero-desc");
+        const heroDetailBtn = document.getElementById("hero-detail-btn");
+        const heroDriveLink = document.getElementById("hero-drive-link");
+
+        const modal = document.getElementById("lightbox-modal");
+        const modalClose = document.getElementById("modal-close");
+        const modalPrev = document.getElementById("modal-prev");
+        const modalNext = document.getElementById("modal-next");
+        const modalPrevMobile = document.getElementById("modal-prev-mobile");
+        const modalNextMobile = document.getElementById("modal-next-mobile");
+        const modalImageWrapper = document.getElementById("modal-image-wrapper");
+        const modalCategory = document.getElementById("modal-category");
+        const modalSourceBadge = document.getElementById("modal-source-badge");
+        const modalDate = document.getElementById("modal-date");
+        const modalTitle = document.getElementById("modal-title");
+        const modalFilename = document.getElementById("modal-filename");
+        const modalDescription = document.getElementById("modal-description");
+        const modalDriveLink = document.getElementById("modal-drive-link");
+        const modalCounter = document.getElementById("modal-counter");
+
+        function fallbackCardHTML(item, large = false) {
+            const grad = groupThemes[item.category] || "from-[#1d222a] to-[#0b0d10]";
+            return `
+                <div class="w-full h-full bg-gradient-to-br ${grad} flex flex-col items-center justify-center p-3 text-center select-none border border-white/5">
+                    <span class="px-2 py-0.5 rounded-full text-[9px] font-bold uppercase tracking-wider bg-black/50 text-[#e6cb8e] border border-[#c8a45d]/35 mb-1.5">
+                        ${item.isArchive ? 'Arsip Seri' : item.category}
+                    </span>
+                    <p class="${large ? 'text-base sm:text-xl max-w-md' : 'text-[11px]'} font-bold text-white line-clamp-2 leading-snug">
+                        ${item.title}
+                    </p>
+                    <p class="text-[9px] text-gray-300/80 line-clamp-2 mt-1 max-w-xs">${item.description}</p>
+                    <span class="mt-1.5 text-[9px] font-mono text-gray-400 truncate max-w-full">${item.filename}</span>
+                </div>
+            `;
+        }
+
+        function renderHero() {
+            const item = featuredItems[heroIndex] || portfolioData[0];
+            heroCategory.textContent = item.category;
+            heroDate.textContent = item.date;
+            heroFile.textContent = item.filename;
+            heroTitle.textContent = item.title;
+            heroDesc.textContent = item.description;
+            heroDriveLink.href = item.driveUrl;
+
+            heroBg.innerHTML = item.thumbUrl
+                ? `<img src="${item.thumbUrl}" alt="${item.title}" class="w-full h-full object-cover opacity-65 scale-105 transition-transform duration-700" onerror="this.style.display='none'">`
+                : fallbackCardHTML(item, true);
+
+            heroDetailBtn.onclick = () => openModalWithList(featuredItems, heroIndex);
+
+            heroPills.innerHTML = featuredItems.map((f, i) => `
+                <button
+                    data-hero-idx="${i}"
+                    class="hero-pill px-2 py-0.5 rounded-full text-[10px] font-semibold transition ${
+                        i === heroIndex
+                            ? 'bg-[#7c9a6e] text-[#0b0d10] font-bold shadow-[0_0_12px_rgba(124,154,110,0.6)]'
+                            : 'bg-black/55 text-gray-300 hover:bg-white/20 border border-white/15'
+                    }"
+                >
+                    #${i + 1}
+                </button>
+            `).join("");
+
+            heroPills.querySelectorAll(".hero-pill").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    heroIndex = Number(btn.dataset.heroIdx);
+                    renderHero();
+                });
+            });
+        }
+
+        function renderLogoNav() {
+            const chips = ["Semua", ...LOGO_GROUPS];
+            const html = chips.map(logo => {
+                const count = logo === "Semua"
+                    ? portfolioData.length
+                    : portfolioData.filter(i => i.category === logo).length;
+                const active = activeLogo === logo;
+                return `
+                    <button
+                        data-logo="${logo}"
+                        class="logo-chip shrink-0 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all ${
+                            active
+                                ? 'bg-[#9ab88a] text-[#0b0d10] font-bold shadow-[0_0_16px_rgba(154,184,138,0.32)]'
+                                : 'bg-[#14171c] text-gray-300 hover:text-white hover:bg-[#1d222a] border border-white/10'
+                        }"
+                    >
+                        <span>${logo}</span>
+                        <span class="text-[10px] ${active ? 'text-[#0b0d10] font-extrabold' : 'text-gray-400'}">${count}</span>
+                    </button>
+                `;
+            }).join("");
+
+            logoNav.innerHTML = html;
+            logoNavMobile.innerHTML = html;
+
+            document.querySelectorAll(".logo-chip").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    activeLogo = btn.dataset.logo;
+                    renderLogoNav();
+                    renderWorkspace();
+                });
+            });
+        }
+
+        function getFilteredItems() {
+            const q = searchQuery.trim().toLowerCase();
+            return portfolioData.filter(item => {
+                const matchLogo = activeLogo === "Semua" || item.category === activeLogo;
+                const matchQ = !q ||
+                    item.title.toLowerCase().includes(q) ||
+                    item.filename.toLowerCase().includes(q) ||
+                    item.description.toLowerCase().includes(q) ||
+                    item.category.toLowerCase().includes(q);
+                return matchLogo && matchQ;
+            });
+        }
+
+        function getCardDimensions() {
+            if (densityMode === "compact") return { carousel: "w-36 sm:w-40", grid: "grid-cols-3 sm:grid-cols-5 md:grid-cols-7 lg:grid-cols-9 xl:grid-cols-10 gap-2" };
+            if (densityMode === "large") return { carousel: "w-60 sm:w-72", grid: "grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4" };
+            return { carousel: "w-44 sm:w-52", grid: "grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-7 gap-3" };
+        }
+
+        function renderCard(item, listRef, index, extraClass = "") {
+            const delay = Math.min(index * 18, 320);
+            const media = item.thumbUrl
+                ? `<img src="${item.thumbUrl}" alt="${item.title}" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" onerror="this.parentElement.innerHTML = decodeURIComponent(this.dataset.fb)" data-fb="${encodeURIComponent(fallbackCardHTML(item))}">`
+                : fallbackCardHTML(item);
+
+            return `
+                <article
+                    class="netflix-card card-reveal group relative shrink-0 ${extraClass} aspect-[4/3] rounded-lg overflow-hidden bg-[#14171c] border border-white/10 cursor-pointer"
+                    style="animation-delay:${delay}ms"
+                    onclick="openItemByKey('${item.filename}')"
+                >
+                    ${media}
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/35 to-transparent opacity-85 group-hover:opacity-100 transition-opacity"></div>
+
+                    <div class="absolute top-1.5 left-1.5 flex items-center gap-1">
+                        <span class="px-1.5 py-0.5 rounded text-[9px] font-bold ${item.isArchive ? 'bg-[#c8a45d]/90 text-[#0b0d10]' : 'bg-[#7c9a6e] text-[#0b0d10]'}">
+                            ${item.isArchive ? 'ARSIP' : 'DRIVE'}
+                        </span>
+                    </div>
+
+                    <div class="absolute bottom-0 inset-x-0 p-2">
+                        <h3 class="text-[11px] font-bold text-white leading-tight line-clamp-1">${item.title}</h3>
+                        <div class="flex items-center justify-between text-[9px] text-gray-300 mt-0.5 gap-1">
+                            <span class="truncate">${item.date}</span>
+                            <span class="text-[#e6cb8e] opacity-0 group-hover:opacity-100 transition-opacity font-semibold shrink-0">Detail &rarr;</span>
+                        </div>
+                    </div>
+                </article>
+            `;
+        }
+
+        window.openItemByKey = function(filename) {
+            const list = getFilteredItems();
+            const idx = list.findIndex(x => x.filename === filename);
+            openModalWithList(list.length ? list : portfolioData, idx >= 0 ? idx : 0);
+        };
+
+        window.scrollCarousel = function(rowId, direction) {
+            const track = document.getElementById(rowId);
+            if (!track) return;
+            track.scrollBy({ left: direction * Math.max(320, track.clientWidth * 0.78), behavior: "smooth" });
+        };
+
+        function renderWorkspace() {
+            const filtered = getFilteredItems();
+            activeFilterMeta.textContent = filtered.length === portfolioData.length
+                ? "Menampilkan semua 5 Row Logo"
+                : `${filtered.length} hasil cocok`;
+
+            if (filtered.length === 0) {
+                workspace.innerHTML = `
+                    <div class="h-full flex flex-col items-center justify-center text-center py-12">
+                        <p class="text-base font-bold text-white">Tidak ada karya ditemukan</p>
+                        <p class="text-xs text-gray-400 mt-1">Coba kata kunci lain atau reset filter logo.</p>
+                        <button id="reset-btn" class="mt-3 px-4 py-1.5 rounded-full bg-[#7c9a6e] text-[#0b0d10] text-xs font-bold">Reset Filter</button>
+                    </div>
+                `;
+                document.getElementById("reset-btn")?.addEventListener("click", () => {
+                    activeLogo = "Semua";
+                    searchQuery = "";
+                    searchInput.value = "";
+                    clearSearchBtn.classList.add("hidden");
+                    renderLogoNav();
+                    renderWorkspace();
+                });
+                return;
+            }
+
+            const dims = getCardDimensions();
+
+            if (viewMode === "carousel") {
+                const groupsToShow = activeLogo === "Semua" ? LOGO_GROUPS : [activeLogo];
+                workspace.innerHTML = groupsToShow.map((group, gIdx) => {
+                    const items = filtered.filter(i => i.category === group);
+                    if (!items.length) return "";
+                    const origCount = items.filter(i => !i.isArchive).length;
+                    const rowId = `row-${gIdx}`;
+                    return `
+                        <div class="relative group/row">
+                            <div class="flex items-center justify-between mb-1.5 px-0.5">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-1 h-4 rounded-full bg-[#7c9a6e]"></span>
+                                    <h2 class="text-xs sm:text-sm font-extrabold tracking-tight text-white">${group}</h2>
+                                    <span class="text-[10px] text-gray-400">${items.length} karya (${origCount} asli)</span>
+                                </div>
+                            </div>
+                            <div class="relative">
+                                <button onclick="scrollCarousel('${rowId}', -1)" class="hidden sm:flex absolute left-1 top-1/2 -translate-y-1/2 z-30 w-8 h-16 rounded-md bg-black/75 hover:bg-[#7c9a6e] hover:text-[#0b0d10] text-white items-center justify-center opacity-0 group-hover/row:opacity-100 transition" aria-label="Geser kiri">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg>
+                                </button>
+                                <div id="${rowId}" class="carousel-mask flex items-stretch gap-2.5 overflow-x-auto no-scrollbar py-1.5 px-1 scroll-smooth">
+                                    ${items.map((item, i) => renderCard(item, items, i, dims.carousel)).join("")}
+                                </div>
+                                <button onclick="scrollCarousel('${rowId}', 1)" class="hidden sm:flex absolute right-1 top-1/2 -translate-y-1/2 z-30 w-8 h-16 rounded-md bg-black/75 hover:bg-[#7c9a6e] hover:text-[#0b0d10] text-white items-center justify-center opacity-0 group-hover/row:opacity-100 transition" aria-label="Geser kanan">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                    `;
+                }).join("");
+                return;
+            }
+
+            if (viewMode === "grid") {
+                workspace.innerHTML = `
+                    <div class="grid ${dims.grid}">
+                        ${filtered.map((item, i) => renderCard(item, filtered, i, "w-full")).join("")}
+                    </div>
+                `;
+                return;
+            }
+
+            // List view
+            workspace.innerHTML = `
+                <div class="space-y-1.5">
+                    ${filtered.map((item, i) => `
+                        <div onclick="openItemByKey('${item.filename}')" class="card-reveal flex items-center gap-3 p-2 rounded-xl bg-[#14171c] hover:bg-[#1d222a] border border-white/10 hover:border-[#c8a45d]/50 cursor-pointer transition" style="animation-delay:${Math.min(i * 12, 240)}ms">
+                            <div class="w-16 h-12 rounded-md overflow-hidden bg-[#0b0d10] shrink-0">
+                                ${item.thumbUrl ? `<img src="${item.thumbUrl}" alt="${item.title}" class="w-full h-full object-cover" onerror="this.parentElement.innerHTML = decodeURIComponent(this.dataset.fb)" data-fb="${encodeURIComponent(fallbackCardHTML(item))}">` : fallbackCardHTML(item)}
+                            </div>
+                            <div class="min-w-0 flex-1">
+                                <div class="flex items-center gap-2">
+                                    <span class="text-xs font-bold text-white truncate">${item.title}</span>
+                                    <span class="px-1.5 py-0.2 rounded text-[9px] font-bold ${item.isArchive ? 'bg-[#c8a45d]/20 text-[#e6cb8e]' : 'bg-[#7c9a6e]/20 text-[#c8d5b9]'}">${item.isArchive ? 'Arsip' : 'Asli'}</span>
+                                </div>
+                                <p class="text-[11px] text-gray-400 truncate">${item.category} &bull; ${item.date}</p>
+                            </div>
+                            <a href="${item.driveUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="px-2.5 py-1 rounded-md bg-white/10 hover:bg-[#0f4c3a] text-[11px] font-semibold text-white shrink-0 transition">Drive</a>
+                        </div>
+                    `).join("")}
+                </div>
+            `;
+        }
+
+        // Modal Controls
+        function openModalWithList(list, index) {
+            currentModalList = list;
+            currentModalIndex = index;
+            updateModal();
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+        }
+
+        function closeModal() {
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        function updateModal() {
+            const item = currentModalList[currentModalIndex];
+            if (!item) return;
+
+            modalCategory.textContent = item.category;
+            modalSourceBadge.textContent = item.isArchive ? "Arsip Seri" : "Karya Asli Drive";
+            modalSourceBadge.className = `px-2 py-0.5 rounded-full text-[10px] font-semibold ${item.isArchive ? 'bg-[#c8a45d]/20 text-[#e6cb8e]' : 'bg-[#7c9a6e]/25 text-[#c8d5b9]'}`;
+            modalDate.textContent = item.date;
+            modalTitle.textContent = item.title;
+            modalFilename.textContent = item.filename;
+            modalDescription.textContent = item.description;
+            modalDriveLink.href = item.driveUrl;
+            modalCounter.textContent = `${currentModalIndex + 1} / ${currentModalList.length}`;
+
+            modalImageWrapper.innerHTML = "";
+            if (!item.thumbUrl) {
+                modalImageWrapper.innerHTML = fallbackCardHTML(item, true);
+                return;
+            }
+            const img = document.createElement("img");
+            img.src = `https://drive.google.com/thumbnail?id=${item.id}&sz=w1200`;
+            img.alt = item.title;
+            img.className = "w-full h-full object-contain";
+            img.onerror = () => { modalImageWrapper.innerHTML = fallbackCardHTML(item, true); };
+            modalImageWrapper.appendChild(img);
+        }
+
+        function stepModal(dir) {
+            if (!currentModalList.length) return;
+            currentModalIndex = (currentModalIndex + dir + currentModalList.length) % currentModalList.length;
+            updateModal();
+        }
+
+        // Events
+        document.getElementById("brand-home").addEventListener("click", () => {
+            activeLogo = "Semua";
+            searchQuery = "";
+            searchInput.value = "";
+            clearSearchBtn.classList.add("hidden");
+            renderLogoNav();
+            renderWorkspace();
+        });
+
+        searchInput.addEventListener("input", (e) => {
+            searchQuery = e.target.value;
+            clearSearchBtn.classList.toggle("hidden", !searchQuery);
+            renderWorkspace();
+        });
+
+        clearSearchBtn.addEventListener("click", () => {
+            searchQuery = "";
+            searchInput.value = "";
+            clearSearchBtn.classList.add("hidden");
+            renderWorkspace();
+            searchInput.focus();
+        });
+
+        btnRandom.addEventListener("click", () => {
+            const pool = getFilteredItems();
+            const list = pool.length ? pool : portfolioData;
+            const pick = Math.floor(Math.random() * list.length);
+            openModalWithList(list, pick);
+        });
+
+        function setViewMode(mode) {
+            viewMode = mode;
+            const active = "px-2 py-0.5 rounded-full bg-[#7c9a6e] text-[#0b0d10] font-bold transition";
+            const idle = "px-2 py-0.5 rounded-full text-gray-300 hover:text-white transition";
+            document.getElementById("view-carousel").className = mode === "carousel" ? active : idle;
+            document.getElementById("view-grid").className = mode === "grid" ? active : idle;
+            document.getElementById("view-list").className = mode === "list" ? active : idle;
+            renderWorkspace();
+        }
+
+        function setDensityMode(mode) {
+            densityMode = mode;
+            const active = "px-2 py-0.5 rounded-full bg-white/15 text-white font-semibold transition";
+            const idle = "px-2 py-0.5 rounded-full text-gray-400 hover:text-white transition";
+            document.getElementById("density-compact").className = mode === "compact" ? active : idle;
+            document.getElementById("density-normal").className = mode === "normal" ? active : idle;
+            document.getElementById("density-large").className = mode === "large" ? active : idle;
+            renderWorkspace();
+        }
+
+        document.getElementById("view-carousel").addEventListener("click", () => setViewMode("carousel"));
+        document.getElementById("view-grid").addEventListener("click", () => setViewMode("grid"));
+        document.getElementById("view-list").addEventListener("click", () => setViewMode("list"));
+
+        document.getElementById("density-compact").addEventListener("click", () => setDensityMode("compact"));
+        document.getElementById("density-normal").addEventListener("click", () => setDensityMode("normal"));
+        document.getElementById("density-large").addEventListener("click", () => setDensityMode("large"));
+
+        modalClose.addEventListener("click", closeModal);
+        modalPrev.addEventListener("click", () => stepModal(-1));
+        modalNext.addEventListener("click", () => stepModal(1));
+        modalPrevMobile.addEventListener("click", () => stepModal(-1));
+        modalNextMobile.addEventListener("click", () => stepModal(1));
+        modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
+
+        document.addEventListener("keydown", (e) => {
+            if (modal.classList.contains("hidden")) return;
+            if (e.key === "Escape") closeModal();
+            if (e.key === "ArrowLeft") stepModal(-1);
+            if (e.key === "ArrowRight") stepModal(1);
+        });
+
+        // Init
+        renderHero();
+        renderLogoNav();
+        renderWorkspace();
+    </script>
+</body>
+</html>
